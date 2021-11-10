@@ -1,10 +1,10 @@
 Presentes:
 
-Teclado (Tela porão)
-Cao (Sala)
-surpresas sulivan (Passarinho)
-Livro (Tela segundo andar)
-Toca urso (Tela Vento)
+- Teclado (Tela porão)
+- Cao (Sala)
+- Surpresas sulivan (Passarinho)
+- Livro (Tela segundo andar)
+- Toca urso (Tela Vento)
 
 Preciso:
 
